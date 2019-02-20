@@ -11,4 +11,4 @@ In the root of the raspberry pi we have the ``main.py``. This python script is t
 
 After that we have folder called libraries which will have all the libraries needed to control the hardware.
 
-We also have a data folder which will be used to save .txt or .csv files to read for the python programs.
+We also have a data folder which will be used to save .txt or .csv files to read for the python programs. In here we can also add folders for images data such as scanned face images.
