@@ -4,7 +4,7 @@
 
 ### Shebang
 
-Every python script will start with a shebang `#!` a shebang is used to define what interpiter to use.
+Every python script will start with a shebang `#!`. A shebang is used to define what interpreter to use.
 
 For example:
 
