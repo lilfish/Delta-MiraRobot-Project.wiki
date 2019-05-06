@@ -15,3 +15,5 @@ The structure is as follows:
   * libraries: Libraries needed to control hardware
   * data: Folder used to save .txt or .csv files to read for the python programs.
     * images: folder for images (such as scanned faces)
+
+There is also an extra folder added called ``example_scripts``. In here you can upload and find all example scripts made for prototyping and testing.
